@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.log
+build/
+dist/
+.cache/
+Tools/lite_launcher/payload.zip
+ExternalMergeTools.exe
+ExternalMergeTools-lite.exe
+*.sha256
+update_state.json
+integration_state.json
+fork_state.json
+settings.json
+.reference-work/
